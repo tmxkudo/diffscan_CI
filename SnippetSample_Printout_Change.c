@@ -6,7 +6,6 @@
 #include <openssl/rand.h>
 #include "ssl_locl.h"
 
-
 static int tls_decrypt_ticket(SSL *s, const unsigned char *etick,
                               int eticklen, const unsigned char *sess_id,
                               int sesslen, SSL_SESSION **psess)
